@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="description" content="MusabYK – Software Engineer specializing in mobile app development.">
+	<title>MusabYK | Software Engineer</title>
+
+	<!-- Styles -->
+	<link rel="stylesheet" href="style.css">
+
+	<!-- Fonts -->
+	<link href="https://api.fontshare.com/v2/css?f[]=poppins@200,300,400,500,600&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
+
+</head>
+
+<body>
+
+	<!-- ===== HEADER ===== -->
+	<header>
+		<span id="logo">MusApp</span>
+
+		<nav class="nav" aria-label="Main navigation">
+			<a href="#about"><i class="fa-solid fa-user" aria-hidden="true"></i> About Me</a>
+			<a href="#work"><i class="fa-brands fa-github" aria-hidden="true"></i> Blog Posts</a>
+			<a href="#skills"><i class="fa-solid fa-star" aria-hidden="true"></i> Skills</a>
+			<a href="#message"><i class="fa-solid fa-envelope" aria-hidden="true"></i> Contact</a>
+		</nav>
+
+		<a class="button" href="Login.html">Logout</a>
+	</header>
+
+	<!-- ===== HOME ===== -->
+	<section id="home" class="homeSection">
+		<img class="profilePic" src="mypic.jpg" alt="Photo of MusabYK">
+
+		<h1>
+			Hi, I'm <span>MusabYK</span><br>
+			Software Engineer &amp; App Developer
+			<i class="fa-solid fa-mobile" aria-hidden="true"></i>
+		</h1>
+
+		<a href="#message" class="button">Contact Me</a>
+	</section>
+
+	<!-- ===== ABOUT ===== -->
+	<section id="about" class="aboutSection">
+		<img class="profilePic" src="mypic.jpg" alt="">
+
+		<h1>About</h1>
+		<p class="about__subtitle">
+			I'm a software engineer specializing in mobile app development,
+			with a focus on Java, Dart, JavaScript, and Python. I have experience
+			building native Android apps and have recently expanded into
+			cross-platform development with Flutter.
+		</p>
+	</section>
+
+	<!-- ===== WORK / BLOG ===== -->
+	<section id="work" class="workSection">
+		<h1>Blogs</h1>
+
+		<div class="workContainer">
+			<a href="#" class="workImg">
+				<img src="work1.jpg" alt="Blog post 1">
+			</a>
+			<a href="#" class="workImg">
+				<img src="work2.jpg" alt="Blog post 2">
+			</a>
+			<a href="#" class="workImg">
+				<img src="work3.jpg" alt="Blog post 3">
+			</a>
+			<a href="#" class="workImg">
+				<img src="work4.jpg" alt="Blog post 4">
+			</a>
+		</div>
+	</section>
+
+	<!-- ===== SKILLS / CERTIFICATES ===== -->
+	<section id="skills" class="skillsSection">
+		<h1>Skills</h1>
+
+		<div class="imgSlider">
+			<img id="prev" src="previous_stage.png" alt="Previous certificate" onclick="prevImg()">
+			<img id="certificateImg" src="certificates/Introduction_to_Java_certificate.jpg" alt="Java certificate"
+				loading="lazy">
+			<img id="next" src="next_stage.png" alt="Next certificate" onclick="nextImg()">
+		</div>
+	</section>
+
+	<!-- ===== CONTACT ===== -->
+	<section id="message" class="messageSection">
+		<h1>Wanna say hello?</h1>
+
+		<form class="messageForm" method="POST">
+			<input class="messageInput" type="text" placeholder="Name" name="name" required>
+			<input class="messageInput" type="email" placeholder="Email" name="email" required>
+			<textarea class="messageInput" placeholder="Your message..." name="message" spellcheck="true"></textarea>
+			<input class="button" type="submit" value="Send">
+		</form>
+	</section>
+
+	<!-- ===== FOOTER ===== -->
+	<footer>
+		<div class="contact">
+			<a href="https://github.com" target="_blank" rel="noopener noreferrer">
+				<i class="fa-brands fa-github" aria-hidden="true"></i> GitHub
+			</a>
+			<a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">
+				<i class="fa-brands fa-linkedin" aria-hidden="true"></i> LinkedIn
+			</a>
+			<p>&copy; 2024 MusabYK. All rights reserved.</p>
+		</div>
+	</footer>
+
+	<script src="Home.js"></script>
+
+</body>
+
+</html>
