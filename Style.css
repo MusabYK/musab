@@ -27,7 +27,8 @@ html {
 body {
   background-color: var(--darker);
   margin: 0;
-  padding-top: 10vh; /* offset for fixed header */
+  padding-top: 10vh;
+  /* offset for fixed header */
 }
 
 h1 {
@@ -90,7 +91,7 @@ header {
   display: flex;
   justify-content: flex-end;
   align-items: center;
-  gap: 40px; // This affects the children
+  gap: 40px;
   width: 100%;
   margin-right: 50px;
 }
@@ -107,6 +108,7 @@ header {
 .nav a:hover {
   color: var(--light-blue);
 }
+
 .nav a:active {
   color: var(--dark);
 }
@@ -136,7 +138,8 @@ header {
 /* =============================================================================
 HOME SECTION & ABOUT SECTION
 ============================================================================= */
-.homeSection, .aboutSection{
+.homeSection,
+.aboutSection {
   width: 100%;
   padding: 20px;
   overflow: auto;
@@ -168,7 +171,8 @@ HOME SECTION & ABOUT SECTION
 /* =============================================================================
    WORK / BLOG SECTION & SKILLS / CERTIFICATE SLIDER SECTION
    ============================================================================= */
-.workSection, .skillsSection {
+.workSection,
+.skillsSection {
   width: 100%;
   padding: 20px;
   text-align: center;
@@ -198,7 +202,8 @@ HOME SECTION & ABOUT SECTION
 #certificateImg {
   width: 50%;
   margin: 10px;
-  border: 10px solid var(--light-blue);;
+  border: 10px solid var(--light-blue);
+  ;
   border-radius: 15px;
   box-shadow: 0 5px 5px 1px var(--shadow);
 }
@@ -211,7 +216,7 @@ HOME SECTION & ABOUT SECTION
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 10px;// this aplies to childeren and it obly works with display property other than static
+  gap: 10px;
 }
 
 .messageInput {
@@ -256,15 +261,19 @@ footer a {
   0% {
     border-bottom-right-radius: 49%;
   }
+
   25% {
     border-bottom-left-radius: 50%;
   }
+
   50% {
     border-top-left-radius: 50%;
   }
+
   75% {
     border-top-right-radius: 50%;
   }
+
   100% {
     border-bottom-right-radius: 50%;
   }
